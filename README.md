@@ -14,3 +14,4 @@ Each mod lives in its own repository:
 - [Codex: Armor Stands](https://github.com/Telmarine/Codex-Armor-Stands)
 - [Codex: Fireworks](https://github.com/Telmarine/Codex-Fireworks)
 - [Codex: Cartography](https://github.com/Telmarine/codex-cartography)
+- [Codex: Vote Party](https://github.com/Telmarine/Codex-Vote-Party)
