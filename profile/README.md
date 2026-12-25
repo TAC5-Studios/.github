@@ -15,3 +15,4 @@
 - [Codex: Fireworks](https://github.com/TAC5-Studios/Codex-Fireworks)
 - [Codex: Cartography](https://github.com/TAC5-Studios/codex-cartography)
 - [Codex: Vote Party](https://github.com/TAC5-Studios/Codex-Vote-Party)
+- [Codex: Spellbrew](https://github.com/TAC5-Studios/codex-spellbrew)
