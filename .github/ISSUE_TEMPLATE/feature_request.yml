@@ -1,0 +1,50 @@
+name: 💡 Hook / Feature Request
+description: Want a new feature, or support for another mod? Ask here.
+title: "[Request]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ![TAC5 Studios](https://img.shields.io/badge/TAC5_STUDIOS-HOOK_%2F_FEATURE_REQUEST-8957E5?style=for-the-badge&labelColor=0D1117)
+
+        Check the open issues first. If someone already asked for it, add a 👍 to that one.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: 🧩 What are you asking for?
+      options:
+        - Hook into another mod
+        - New feature
+        - Change to an existing feature
+    validations:
+      required: true
+
+  - type: textarea
+    id: request
+    attributes:
+      label: 💡 Describe it
+      placeholder: What should it do?
+    validations:
+      required: true
+
+  - type: input
+    id: hook_mod
+    attributes:
+      label: 🔗 Mod to hook into
+      description: Hook requests only. Paste the mod's CurseForge, Modrinth or GitHub link.
+
+  - type: input
+    id: mc_version
+    attributes:
+      label: 🎮 Minecraft version
+      placeholder: 1.21.1
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 📸 Anything else
+      description: Optional. Screenshots, examples or links.
