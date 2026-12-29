@@ -1,0 +1,74 @@
+name: 🐛 Bug Report
+description: Something broken? Report it here.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ![TAC5 Studios](https://img.shields.io/badge/TAC5_STUDIOS-BUG_REPORT-00C853?style=for-the-badge&labelColor=0D1117)
+
+        Check the open issues first. If your bug is already there, add your log to that one.
+
+  - type: input
+    id: mod_version
+    attributes:
+      label: 📦 Mod version
+      placeholder: 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: mc_version
+    attributes:
+      label: 🎮 Minecraft version
+      placeholder: 1.21.1
+    validations:
+      required: true
+
+  - type: textarea
+    id: bug
+    attributes:
+      label: 🐛 What's the bug?
+      placeholder: What happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 🔁 Steps to reproduce
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: ✅ What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: conflicts
+    attributes:
+      label: ⚔️ Conflicting mods
+      description: Optional. List any mod that clashes with this one, with its version.
+
+  - type: input
+    id: log
+    attributes:
+      label: 📜 Log
+      description: Upload your latest.log or crash report to [mclo.gs](https://mclo.gs) and paste the link.
+      placeholder: https://mclo.gs/xxxxxxx
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 📸 Screenshots
+      description: Optional. Drag and drop images here.
